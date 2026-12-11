@@ -6,4 +6,4 @@ O programa não lê nem altera nenhum outro arquivo do seu Drive e não envia ne
 
 Você pode se desconectar a qualquer momento em Configurações e apagar os dados do app em Conta Google → Segurança → Apps com acesso à conta.
 
-Contato: SEU-EMAIL-AQUI
+Contato: jonatanfragoso@gmail.com
